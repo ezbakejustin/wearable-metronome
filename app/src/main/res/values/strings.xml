@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Metronome</string>
+    <string name="start">Start</string>
+    <string name="stop">Stop</string>
+    <string name="bpm_label">BPM</string>
+    <string name="sound_only">Sound Only</string>
+    <string name="vibration_only">Vibration Only</string>
+    <string name="sound_and_vibration">Sound + Vibration</string>
+    <string name="vibration_strength">Vibration Strength</string>
+</resources>
+
